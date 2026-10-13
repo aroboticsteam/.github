@@ -5,10 +5,10 @@
 
 | Repo | What it is |
 |---|---|
-| [`vex-tm-tools`](https://github.com/example/vex-tm-tools) | Competition-control system for running VEX TM events. Connects to a VEX TM field-set's WebSocket/REST API and drives Spotify playback, an ATEM switcher, a ZerOS lighting board, and OBS scenes off live match events, via a YAML/Jinja2 automation engine. FastAPI + Postgres + Redis backend with a React admin SPA. |
-| [`example-stats`](https://github.com/example/example-stats) | A live stats site for VEX IQ and V5RC teams — season filtering, awards, skills, and more. React/Vite frontend on Cloudflare Pages, backed by a Cloudflare Worker that proxies and caches the VEX Robotics Events API. |
-| [`example-home`](https://github.com/example/example-home) | A Robotics landing page — a customisable React, Vite, and Tailwind CSS site. |
+| [`vex-tm-tools`](https://github.com/aroboticsteam/vex-tm-tools) | Competition-control system for running VEX TM events. Connects to a VEX TM field-set's WebSocket/REST API and drives Spotify playback, an ATEM switcher, a ZerOS lighting board, and OBS scenes off live match events, via a YAML/Jinja2 automation engine. FastAPI + Postgres + Redis backend with a React admin SPA. |
+| [`example-stats`](https://github.com/aroboticsteam/example-stats) | A live stats site for VEX IQ and V5RC teams — season filtering, awards, skills, and more. React/Vite frontend on Cloudflare Pages, backed by a Cloudflare Worker that proxies and caches the VEX Robotics Events API. |
+| [`example-home`](https://github.com/aroboticsteam/example-home) | A Robotics landing page — a customisable React, Vite, and Tailwind CSS site. |
 
 ## About
 
-This org holds the tooling built by student and volunteer contributors to run those events and support the teams — from tournament-day automation to public-facing stats and web pages.
+This org holds the tooling built by student and volunteer contributors to run those events and support the teams from said schools — from tournament-day automation to public-facing stats and web pages.
